@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header>
+            <div class="weather-icon">☀️</div>
+
+            <h1>Weather App</h1>
+
+            <p>Check the weather anywhere in the world.</p>
+        </header>
+
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+        </div>
+
+
+        <div id="error" class="error hidden"></div>
+
+
+        <section id="weather" class="weather hidden">
+
+            <div class="location">
+
+                <h2 id="city">Lahore</h2>
+
+                <p id="country">Pakistan</p>
+
+            </div>
+
+
+            <div class="main-weather">
+
+                <img
+                    id="weatherImage"
+                    src=""
+                    alt="Weather icon"
+                >
+
+                <div>
+
+                    <div class="temperature">
+                        <span id="temperature">0</span>°C
+                    </div>
+
+                    <p id="condition">Clear</p>
+
+                    <p class="feels">
+                        Feels like
+                        <span id="feelsLike">0</span>°C
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="details">
+
+                <div class="detail-card">
+
+                    <span>💧</span>
+
+                    <p>Humidity</p>
+
+                    <strong id="humidity">
+                        0%
+                    </strong>
+
+                </div>
+
+
+                <div class="detail-card">
+
+                    <span>💨</span>
+
+                    <p>Wind</p>
+
+                    <strong id="wind">
+                        0 km/h
+                    </strong>
+
+                </div>
+
+
+                <div class="detail-card">
+
+                    <span>☀️</span>
+
+                    <p>UV Index</p>
+
+                    <strong id="uv">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="detail-card">
+
+                    <span>🌡️</span>
+
+                    <p>Pressure</p>
+
+                    <strong id="pressure">
+                        0 mb
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <h3 class="forecast-title">
+                3-Day Forecast
+            </h3>
+
+            <div id="forecast" class="forecast"></div>
+
+        </section>
+
+
+        <div id="welcome" class="welcome">
+
+            <div>🌤️</div>
+
+            <h2>Search for a city</h2>
+
+            <p>
+                Enter a city above to see its weather.
+            </p>
+
+        </div>
+
+
+        <footer>
+            Weather data provided by WeatherAPI.com
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
